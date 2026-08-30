@@ -8,15 +8,19 @@ Data Science graduate from Umm Al-Qura University (College of Computing). I buil
 
 ### 🔧 What I work with
 - **Languages:** Python, SQL
-- **ML / DL:** Scikit-learn, PyTorch, TensorFlow, Transformers (BERT / AraBERT), EfficientNet
+- **ML / DL:** Scikit-learn, PyTorch, TensorFlow, Transformers (BERT / AraBERT / Qwen), EfficientNet, Sentence-Transformers
 - **Data & Analysis:** Pandas, NumPy, Matplotlib, Seaborn, EasyOCR, Excel
-- **Focus areas:** Deep Learning, NLP, Computer Vision, Multimodal Fusion, Data Analysis
+- **Focus areas:** Deep Learning, NLP, Computer Vision, Multimodal Fusion, LLMs, Data Analysis
 
 ---
 
-### 🚀 Featured Project
-**[Aseel — Multimodal AI System for Counterfeit Product Detection](https://github.com/Manarali101/Aseel-Counterfeit-Detection)**
-A deep learning system that detects counterfeit products in e-commerce by fusing four data sources — product images, structured metadata, text reviews, and OCR-extracted text. Achieved **98.9% accuracy** and **99.9% AUC-ROC** under 5-fold cross-validation. Built in collaboration with **Salla**.
+### 🚀 Featured Projects
+
+**[Aseel — Multimodal AI for Counterfeit Product Detection](https://github.com/Manarali101/Aseel-Counterfeit-Detection)**
+A deep learning system that detects counterfeit products in e-commerce by fusing four data sources — product images, structured metadata, text reviews, and OCR text. Achieved **98.9% accuracy** and **99.9% AUC-ROC** under 5-fold cross-validation. Built in collaboration with **Salla**.
+
+**[CHADAI — Zero-Shot Arabic Genre Classification](https://github.com/Manarali101/AraGenre-Arabic-Genre-Classification)** 🏆 *4th place*
+A two-stage bi-encoder + LLM reranking system for the AraGenre 2026 shared task, classifying 27,972 Arabic texts across 74 genres in a zero-shot setting. Placed **4th** on the official leaderboard, with a system description paper for ArabicNLP / EMNLP 2026.
 
 ---
 
