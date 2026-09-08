@@ -1,16 +1,16 @@
-# Hi, I'm Manar Alsubhi 👋
+ر# Hi, I'm Manar Alsubhi 👋
 
 **Data Scientist | Machine Learning & Deep Learning**
 
-Data Science graduate from Umm Al-Qura University (College of Computing). I build end-to-end machine learning systems that turn complex, multi-source data into reliable results — from data collection and cleaning to model training and evaluation.
+Data Science graduate from Umm Al-Qura University (College of Computing). I build end-to-end machine learning systems and data analyses that turn complex, multi-source data into reliable, decision-ready results.
 
 ---
 
 ### 🔧 What I work with
-- **Languages:** Python, SQL
+- **Languages:** Python, R, SQL
 - **ML / DL:** Scikit-learn, PyTorch, TensorFlow, Transformers (BERT / AraBERT / Qwen), EfficientNet, Sentence-Transformers
-- **Data & Analysis:** Pandas, NumPy, Matplotlib, Seaborn, EasyOCR, Excel
-- **Focus areas:** Deep Learning, NLP, Computer Vision, Multimodal Fusion, LLMs, Data Analysis
+- **Data & Visualization:** Pandas, NumPy, Power BI, Tableau, Excel, Matplotlib, Seaborn
+- **Focus areas:** Deep Learning, NLP, Computer Vision, Multimodal AI, LLMs, Data Analysis
 
 ---
 
@@ -21,6 +21,9 @@ A deep learning system that detects counterfeit products in e-commerce by fusing
 
 **[CHADAI — Zero-Shot Arabic Genre Classification](https://github.com/Manarali101/AraGenre-Arabic-Genre-Classification)** 🏆 *4th place*
 A two-stage bi-encoder + LLM reranking system for the AraGenre 2026 shared task, classifying 27,972 Arabic texts across 74 genres in a zero-shot setting. Placed **4th** on the official leaderboard, with a system description paper for ArabicNLP / EMNLP 2026.
+
+**[Superstore Sales & Profit Analysis](https://public.tableau.com/app/profile/manar.alsubhi/viz/SA_17888372997240/Dashboard1)** 📊 *Interactive Dashboard*
+An interactive Tableau dashboard analyzing retail sales and profit — KPI cards, regional profitability, sales seasonality, and a geographic sales map — turning raw data into clear business insights.
 
 ---
 
