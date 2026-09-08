@@ -1,4 +1,4 @@
-ر# Hi, I'm Manar Alsubhi 👋
+# Hi, I'm Manar Alsubhi 👋
 
 **Data Scientist | Machine Learning & Deep Learning**
 
