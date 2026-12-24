@@ -22,8 +22,8 @@ A deep learning system that detects counterfeit products in e-commerce by fusing
 **[CHADAI — Zero-Shot Arabic Genre Classification](https://github.com/Manarali101/AraGenre-Arabic-Genre-Classification)** 🏆 *4th place*
 A two-stage bi-encoder + LLM reranking system for the AraGenre 2026 shared task, classifying 27,972 Arabic texts across 74 genres in a zero-shot setting. Placed **4th** on the official leaderboard, with a system description paper for ArabicNLP / EMNLP 2026.
 
-**[Superstore Sales & Profit Analysis](https://public.tableau.com/app/profile/manar.alsubhi/viz/SA_17888372997240/Dashboard1)** 📊 *Interactive Dashboard*
-An interactive Tableau dashboard analyzing retail sales and profit — KPI cards, regional profitability, sales seasonality, and a geographic sales map — turning raw data into clear business insights.
+**[Pharmacy Sales Analytics](https://github.com/Manarali101/Pharmacy-Sales-Analytics)** 📊 *Power BI Dashboard*  
+An analysis of 316,000 real sales lines with SQL, basket analysis, and a 5-page Power BI dashboard. Found a wrong year and **30,750 undated receipts** in the source data, then turned the results into stock and staffing recommendations.
 
 ---
 
