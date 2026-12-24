@@ -1,32 +1,38 @@
-# Hi, I'm Manar Alsubhi 👋
+# Manar Alsubhi
 
-**Data Scientist | Machine Learning & Deep Learning**
+**Data Analyst | BI and Applied AI** · Jeddah, Saudi Arabia
 
-Data Science graduate from Umm Al-Qura University (College of Computing). I build end-to-end machine learning systems and data analyses that turn complex, multi-source data into reliable, decision-ready results.
+Data Science graduate from Umm Al-Qura University (2026). I clean and question messy data, then turn it into dashboards and models people can act on. I completed a five-month data analyst training at the Ministry of Hajj and Umrah, working with about 10,000 records.
 
----
+Open to data analyst, BI, AI and business analyst roles in Jeddah, Makkah or remote.
 
-### 🔧 What I work with
-- **Languages:** Python, R, SQL
-- **ML / DL:** Scikit-learn, PyTorch, TensorFlow, Transformers (BERT / AraBERT / Qwen), EfficientNet, Sentence-Transformers
-- **Data & Visualization:** Pandas, NumPy, Power BI, Tableau, Excel, Matplotlib, Seaborn
-- **Focus areas:** Deep Learning, NLP, Computer Vision, Multimodal AI, LLMs, Data Analysis
+## Selected work
 
----
+### [Pharmacy Sales Analytics](https://github.com/Manarali101/Pharmacy-Sales-Analytics)
+SQL, Power BI, DAX, Python
 
-### 🚀 Featured Projects
+Analysed 316,000 real sales lines and built a five-page dashboard. Found that the source data had the wrong year and 30,750 undated receipts, both of which would have changed the conclusions.
 
-**[Aseel — Multimodal AI for Counterfeit Product Detection](https://github.com/Manarali101/Aseel-Counterfeit-Detection)**
-A deep learning system that detects counterfeit products in e-commerce by fusing four data sources — product images, structured metadata, text reviews, and OCR text. Achieved **98.9% accuracy** and **99.9% AUC-ROC** under 5-fold cross-validation. Built in collaboration with **Salla**.
+[![Pharmacy sales dashboard](https://raw.githubusercontent.com/Manarali101/Pharmacy-Sales-Analytics/main/images/dashboard_overview.png)](https://github.com/Manarali101/Pharmacy-Sales-Analytics)
 
-**[CHADAI — Zero-Shot Arabic Genre Classification](https://github.com/Manarali101/AraGenre-Arabic-Genre-Classification)** 🏆 *4th place*
-A two-stage bi-encoder + LLM reranking system for the AraGenre 2026 shared task, classifying 27,972 Arabic texts across 74 genres in a zero-shot setting. Placed **4th** on the official leaderboard, with a system description paper for ArabicNLP / EMNLP 2026.
+### [Aseel: counterfeit product detection](https://github.com/Manarali101/Aseel-Counterfeit-Detection)
+PyTorch, AraBERT, EfficientNet, OCR
 
-**[Pharmacy Sales Analytics](https://github.com/Manarali101/Pharmacy-Sales-Analytics)** 📊 *Power BI Dashboard*  
-An analysis of 316,000 real sales lines with SQL, basket analysis, and a 5-page Power BI dashboard. Found a wrong year and **30,750 undated receipts** in the source data, then turned the results into stock and staffing recommendations.
+Graduation project built with Salla. Combines product images, reviews, OCR text and product data, and reached 98.9% accuracy on 2,477 products in five-fold cross-validation.
 
----
+### [CHADAI: Arabic genre classification](https://github.com/Manarali101/AraGenre-Arabic-Genre-Classification)
+Sentence-Transformers, Qwen, Fanar
 
-### 📫 Let's connect
-- **Email:** manaralialsubhi1212@gmail.com
-- **LinkedIn:** [linkedin.com/in/manar-a-alsubhi](https://www.linkedin.com/in/manar-a-alsubhi)
+Placed 4th in the AraGenre 2026 shared task, classifying 27,972 Arabic sentences into 74 genres unseen in training. System paper at ArabicNLP / EMNLP 2026.
+
+## Skills
+
+| | |
+|---|---|
+| **Analysis and BI** | SQL, Power BI, DAX, Tableau, Excel |
+| **Programming** | Python, R, pandas |
+| **Machine learning** | scikit-learn, PyTorch, TensorFlow, NLP, computer vision |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/manar-a-alsubhi) · [manaralialsubhi1212@gmail.com](mailto:manaralialsubhi1212@gmail.com)
