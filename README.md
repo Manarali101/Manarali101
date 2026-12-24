@@ -35,4 +35,4 @@ Placed 4th in the AraGenre 2026 shared task, classifying 27,972 Arabic sentences
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/manar-a-alsubhi) · [manaralialsubhi1212@gmail.com](mailto:manaralialsubhi1212@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/manar-a-alsubhi-298b69336) · [manaralialsubhi1212@gmail.com](mailto:manaralialsubhi1212@gmail.com)
