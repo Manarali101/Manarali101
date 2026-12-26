@@ -25,7 +25,7 @@ Forecasts weekly card spending in Makkah, Madinah and Jeddah from Saudi Central 
 ### [Product Analytics: Funnel, Retention and Email Test](https://github.com/Manarali101/Product-Analytics-Funnel-Retention-AB-Test)
 SQL (DuckDB), Python, A/B testing · [interactive report](https://manarali101.github.io/Product-Analytics-Funnel-Retention-AB-Test/)
 
-Followed 1.3 million visitors of an online beauty shop from first visit to repeat order: 76% never fill a cart, and 12% of shoppers who leave a cart unbought come back and buy from it. Also analysed a randomised email experiment with 64,000 customers of another retailer and designed the next test.
+Followed 1.3 million visitors of an online beauty shop from first visit to repeat order: 76% add nothing to a cart within 28 days, and 12% of shoppers who leave a cart unbought buy something from it within 14 days. Also analysed a randomised email experiment with 64,000 customers of another retailer and designed the next test.
 
 [![Product analytics report](https://raw.githubusercontent.com/Manarali101/Product-Analytics-Funnel-Retention-AB-Test/main/images/hero.png)](https://manarali101.github.io/Product-Analytics-Funnel-Retention-AB-Test/)
 
