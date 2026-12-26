@@ -15,6 +15,13 @@ Analysed 316,000 real sales lines and built a five-page dashboard. Found that th
 
 [![Pharmacy sales dashboard](https://raw.githubusercontent.com/Manarali101/Pharmacy-Sales-Analytics/main/images/dashboard_overview.png)](https://github.com/Manarali101/Pharmacy-Sales-Analytics)
 
+### [Ramadan and Hajj Demand Forecast](https://github.com/Manarali101/Hajj-Ramadan-Demand-Forecast)
+Python, Prophet, XGBoost
+
+Forecasts weekly card spending in Makkah, Madinah and Jeddah from Saudi Central Bank data. Averaging Prophet and XGBoost cut the error to 6.4%, against 11.6% for the best simple baseline.
+
+[![Makkah weekly spending](https://raw.githubusercontent.com/Manarali101/Hajj-Ramadan-Demand-Forecast/main/images/makkah_history.png)](https://github.com/Manarali101/Hajj-Ramadan-Demand-Forecast)
+
 ### [Aseel: counterfeit product detection](https://github.com/Manarali101/Aseel-Counterfeit-Detection)
 PyTorch, AraBERT, EfficientNet, OCR
 
@@ -31,7 +38,7 @@ Placed 4th in the AraGenre 2026 shared task, classifying 27,972 Arabic sentences
 |---|---|
 | **Analysis and BI** | SQL, Power BI, DAX, Tableau, Excel |
 | **Programming** | Python, R, pandas |
-| **Machine learning** | scikit-learn, PyTorch, TensorFlow, NLP, computer vision |
+| **Machine learning** | scikit-learn, XGBoost, PyTorch, TensorFlow, forecasting, NLP, computer vision |
 
 ## Contact
 
