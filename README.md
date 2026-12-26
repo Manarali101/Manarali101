@@ -22,6 +22,13 @@ Forecasts weekly card spending in Makkah, Madinah and Jeddah from Saudi Central 
 
 [![Makkah weekly spending](https://raw.githubusercontent.com/Manarali101/Hajj-Ramadan-Demand-Forecast/main/images/makkah_history.png)](https://github.com/Manarali101/Hajj-Ramadan-Demand-Forecast)
 
+### [Saudi Labor Law Search](https://github.com/Manarali101/Saudi-Labor-Law-Search)
+Python, NLP, semantic search, Gradio · [live app](https://huggingface.co/spaces/manarkill/saudi-labor-law-search)
+
+Finds the Labor Law article that answers a question written in Saudi dialect. The right article is among the first five results for 96% of held-out dialect questions, against 39% for keyword search. Tested two language models for writing the answers and left them out because each got 25 of 112 wrong.
+
+[![Saudi Labor Law Search](https://raw.githubusercontent.com/Manarali101/Saudi-Labor-Law-Search/main/images/app.png)](https://github.com/Manarali101/Saudi-Labor-Law-Search)
+
 ### [Aseel: counterfeit product detection](https://github.com/Manarali101/Aseel-Counterfeit-Detection)
 PyTorch, AraBERT, EfficientNet, OCR
 
