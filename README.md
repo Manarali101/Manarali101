@@ -5,13 +5,13 @@
 
 <sub>One real day of 365 parcels. The beam lights the 41 that arrived late, from my <a href="https://manarali101.github.io/Late-Delivery-Prediction-Service/">late delivery project</a>.</sub>
 
-Data Science graduate from Umm Al-Qura University (2026), based in Jeddah. I question messy data first, then turn it into dashboards, models and AI tools, and I report where each one fails as well as where it works.
-
-I completed a five-month data analyst training at the Ministry of Hajj and Umrah, working with about 10,000 records.
+**[Portfolio](https://manarali101.github.io/)** &nbsp;|&nbsp; [CV (PDF)](https://manarali101.github.io/Manar_Alsubhi_CV.pdf) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/manar-a-alsubhi-298b69336) &nbsp;|&nbsp; [manaralialsubhi1212@gmail.com](mailto:manaralialsubhi1212@gmail.com)
 
 **Open to data analyst, BI, AI and business analyst roles in Jeddah, Makkah or remote.**
 
-**[Portfolio](https://manarali101.github.io/)** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/manar-a-alsubhi-298b69336) &nbsp;|&nbsp; [manaralialsubhi1212@gmail.com](mailto:manaralialsubhi1212@gmail.com)
+Data Science graduate from Umm Al-Qura University (2026), based in Jeddah. I question messy data first, then turn it into dashboards, models and AI tools, and I report where each one fails as well as where it works.
+
+I completed a five-month data analyst training at the Ministry of Hajj and Umrah, working with about 10,000 records.
 
 ## Projects
 
@@ -26,7 +26,7 @@ I completed a five-month data analyst training at the Ministry of Hajj and Umrah
 <td width="50%" valign="top">
 <a href="https://manarali101.github.io/Late-Delivery-Prediction-Service/"><img src="images/late.png" alt="Late Delivery Prediction"></a>
 <br><b><a href="https://github.com/Manarali101/Late-Delivery-Prediction-Service">Late Delivery Prediction</a></b> &nbsp;|&nbsp; <a href="https://manarali101.github.io/Late-Delivery-Prediction-Service/">Live demo</a>
-<br>Ranks each day's parcels by their risk of arriving late and says why. Checking one parcel in ten finds 36% of the late ones, against 32% for a simple rule.
+<br>Ranks each day's parcels by their risk of arriving late and says why. Checking one parcel in ten finds 35.8% of the late ones, against 31.9% for a simple rule.
 <br><sub>LightGBM, FastAPI, Docker, monitoring</sub>
 </td>
 </tr>
@@ -48,7 +48,7 @@ I completed a five-month data analyst training at the Ministry of Hajj and Umrah
 <td width="50%" valign="top">
 <a href="https://github.com/Manarali101/Pharmacy-Sales-Analytics"><img src="images/pharmacy.png" alt="Pharmacy Sales Analytics"></a>
 <br><b><a href="https://github.com/Manarali101/Pharmacy-Sales-Analytics">Pharmacy Sales Analytics</a></b>
-<br>A five-page Power BI dashboard on 316,000 real sales lines. Found a wrong year and 30,750 undated receipts that would have changed the conclusions.
+<br>A five-page Power BI dashboard on 316,201 real sales lines. Found a wrong year and 30,750 undated receipts that would have changed the conclusions.
 <br><sub>SQL, Power BI, DAX, Python</sub>
 </td>
 <td width="50%" valign="top">
