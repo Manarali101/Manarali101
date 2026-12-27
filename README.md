@@ -1,4 +1,9 @@
-![Manar Alsubhi, data analyst who builds AI that shows its work](images/banner.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="images/lighthouse-phone.svg">
+  <img src="images/lighthouse.svg" alt="Manar Alsubhi, data analyst. Manar is Arabic for lighthouse: its beam crosses a field of parcels and lights the late ones." width="100%">
+</picture>
+
+<sub>One real day of 365 parcels. The beam lights the 41 that arrived late, from my <a href="https://manarali101.github.io/Late-Delivery-Prediction-Service/">late delivery project</a>.</sub>
 
 Data Science graduate from Umm Al-Qura University (2026), based in Jeddah. I question messy data first, then turn it into dashboards, models and AI tools, and I report where each one fails as well as where it works.
 
