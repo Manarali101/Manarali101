@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="images/lighthouse-phone.svg">
-  <img src="images/lighthouse.svg" alt="Manar Alsubhi, data analyst. Manar is Arabic for lighthouse: its beam crosses a field of parcels and lights the late ones." width="100%">
+  <source media="(max-width: 600px)" srcset="images/manar-phone.svg">
+  <img src="images/manar.svg" alt="Manar Alsubhi, data analyst. Manar is Arabic for lighthouse: its beam crosses a field of parcels and lights the late ones." width="100%">
 </picture>
 
 <sub>One real day of 365 parcels. The beam lights the 41 that arrived late, from my <a href="https://manarali101.github.io/Late-Delivery-Prediction-Service/">late delivery project</a>.</sub>
