@@ -8,6 +8,13 @@ Open to data analyst, BI, AI and business analyst roles in Jeddah, Makkah or rem
 
 ## Selected work
 
+### [Ask the Saudi Property Market](https://github.com/Manarali101/Saudi-Real-Estate-Data-Agent)
+Python, SQL (DuckDB), LLM agent, Gradio · [live app](https://huggingface.co/spaces/manarkill/saudi-real-estate-agent)
+
+An AI agent that answers questions in Saudi dialect from 1.4 million property sales and shows the SQL behind each number. The best of three open models answered 84 of 86 test questions correctly. Cleaning the data removed 136 billion SAR counted twice in 2020.
+
+[![City model built from district prices](https://raw.githubusercontent.com/Manarali101/Saudi-Real-Estate-Data-Agent/main/images/hero.png)](https://huggingface.co/spaces/manarkill/saudi-real-estate-agent)
+
 ### [Pharmacy Sales Analytics](https://github.com/Manarali101/Pharmacy-Sales-Analytics)
 SQL, Power BI, DAX, Python
 
@@ -52,7 +59,7 @@ Placed 4th in the AraGenre 2026 shared task, classifying 27,972 Arabic sentences
 |---|---|
 | **Analysis and BI** | SQL, Power BI, DAX, Tableau, Excel, A/B testing |
 | **Programming** | Python, R, pandas |
-| **Machine learning** | scikit-learn, XGBoost, PyTorch, TensorFlow, forecasting, NLP, computer vision |
+| **Machine learning** | scikit-learn, XGBoost, PyTorch, TensorFlow, forecasting, NLP, LLM agents, computer vision |
 
 ## Contact
 
