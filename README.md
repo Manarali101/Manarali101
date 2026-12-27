@@ -11,7 +11,7 @@
 
 Data Science graduate from Umm Al-Qura University (2026), based in Jeddah. I question messy data first, then turn it into dashboards, models and AI tools, and I report where each one fails as well as where it works.
 
-I completed a five-month data analyst training at the Ministry of Hajj and Umrah, working with about 10,000 records.
+I completed a five-month data analyst training at the Ministry of Hajj and Umrah, where I worked with about 10,000 records and built a Power BI dashboard on pilgrim complaints, satisfaction and issue resolution.
 
 ## Projects
 
