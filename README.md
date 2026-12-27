@@ -11,7 +11,7 @@ I completed a five-month data analyst training at the Ministry of Hajj and Umrah
 
 **Open to data analyst, BI, AI and business analyst roles in Jeddah, Makkah or remote.**
 
-[LinkedIn](https://www.linkedin.com/in/manar-a-alsubhi-298b69336) &nbsp;|&nbsp; [manaralialsubhi1212@gmail.com](mailto:manaralialsubhi1212@gmail.com)
+**[Portfolio](https://manarali101.github.io/)** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/manar-a-alsubhi-298b69336) &nbsp;|&nbsp; [manaralialsubhi1212@gmail.com](mailto:manaralialsubhi1212@gmail.com)
 
 ## Projects
 
